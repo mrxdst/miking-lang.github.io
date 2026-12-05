@@ -102,14 +102,14 @@ const config = {
             label: 'Documentation',
           },
           {
-            to: 'publications',
-            position: 'left',
-            label: 'Publications',
-          },
-          {
             to: 'playground',
             position: 'left',
             label: 'Playground',
+          },
+          {
+            to: 'publications',
+            position: 'left',
+            label: 'Publications',
           },
           {
             to: 'workshop-2025',
